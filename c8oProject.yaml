@@ -1,8 +1,9 @@
 ↑convertigo: 8.0.0.m006
 ↓cda_b64_img [core.Project]: 
-  comment: Mashup Sequencer project
+  comment: This project showcases how to build a Convertigo sequence that dynamically returns a Base64-encoded image via an XML/JSON response. This is particularly useful for embedding images directly into web pages or applications without relying on external file hosting.
   contextTimeout: 59
   corsOrigin: =Origin
   httpSessionTimeout: 60
+  version: 1.0
   ↓void [connectors.SqlConnector]: 🗏 connectors/void.yaml
-  ↓NewSequence [sequences.GenericSequence]: 🗏 sequences/NewSequence.yaml
+  ↓get_B64_img [sequences.GenericSequence]: 🗏 sequences/get_B64_img.yaml
